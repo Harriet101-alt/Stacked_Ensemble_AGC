@@ -7,6 +7,14 @@
 
 ---
 
+## Demo
+
+A 70-second walkthrough of the app: adjusting site conditions, running the stacked ensemble, the consensus and carbon outputs, and the Model Story page.
+
+**Watch:** https://harriet101-alt.github.io/Stacked_Ensemble_AGC/demo/app_demo.mp4
+
+---
+
 ## Overview
 
 This tool provides an interactive decision support interface for estimating AGB (Mg/ha)
