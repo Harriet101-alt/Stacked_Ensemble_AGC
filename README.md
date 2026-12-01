@@ -11,6 +11,8 @@
 
 A 70-second walkthrough of the app: adjusting site conditions, running the stacked ensemble, the consensus and carbon outputs, and the Model Story page.
 
+**Live app:** https://stackedensembleagc-ducxnnekw8q6pf7bm3spof.streamlit.app (hosted on Streamlit Community Cloud; if it has been idle it may take about a minute to wake up)
+
 **Watch:** https://harriet101-alt.github.io/Stacked_Ensemble_AGC/demo/app_demo.mp4
 
 ---
